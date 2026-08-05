@@ -1,0 +1,3 @@
+C:/Users/chull/Examen_Estructura_Datos/build/CMakeFiles/examen.dir
+C:/Users/chull/Examen_Estructura_Datos/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/chull/Examen_Estructura_Datos/build/CMakeFiles/ZERO_CHECK.dir
